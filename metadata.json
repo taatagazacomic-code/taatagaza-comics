@@ -1,0 +1,6 @@
+{
+  "name": "Taatagaza",
+  "description": "Taatagaza Comics Live Android reader, catalog explorer, reading library, and REST backend sync client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
